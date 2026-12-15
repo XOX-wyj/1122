@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>甜屿 Pâtisserie · 法式甜品工坊</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232B1D18'/%3E%3Ccircle cx='32' cy='32' r='20' fill='%23D96F80'/%3E%3Cpath d='M32 18c3 0 6 5 6 10s-3 10-6 10-6-5-6-10 3-10 6-10z' fill='%23FAF4EC'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<!-- ===== 顶栏 ===== -->
+<header class="topbar">
+  <nav class="nav">
+    <a class="brand" href="#top">
+      <span class="cn">甜屿</span><span class="en">PÂTISSERIE</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">关于</a></li>
+      <li><a href="#works">招牌</a></li>
+      <li><a href="#services">服务</a></li>
+      <li><a href="#team">团队</a></li>
+      <li><a href="#contact">联系</a></li>
+      <li><a class="nav-cta" href="#contact">预约到店</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="home">
+  <svg class="bunting" viewBox="0 0 1200 56" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 10 H1200" stroke="#C08A4B" stroke-width="1.5" fill="none" opacity=".5"/>
+    <g fill="#D96F80"><path d="M0 10 l22 30 h44 z"/></g>
+    <g fill="#C08A4B" transform="translate(66)"><path d="M0 8 l22 32 h44 z"/></g>
+    <g fill="#F9E4E4" transform="translate(132)"><path d="M0 10 l22 30 h44 z"/></g>
+    <g fill="#2B1D18" transform="translate(198)"><path d="M0 9 l22 31 h44 z"/></g>
+    <g fill="#D96F80" transform="translate(264)"><path d="M0 10 l22 30 h44 z"/></g>
+    <g fill="#C08A4B" transform="translate(330)"><path d="M0 8 l22 32 h44 z"/></g>
+    <g fill="#F9E4E4" transform="translate(396)"><path d="M0 10 l22 30 h44 z"/></g>
+    <g fill="#2B1D18" transform="translate(462)"><path d="M0 9 l22 31 h44 z"/></g>
+    <g fill="#D96F80" transform="translate(528)"><path d="M0 10 l22 30 h44 z"/></g>
+    <g fill="#C08A4B" transform="translate(594)"><path d="M0 8 l22 32 h44 z"/></g>
+    <g fill="#F9E4E4" transform="translate(660)"><path d="M0 10 l22 30 h44 z"/></g>
+    <g fill="#2B1D18" transform="translate(726)"><path d="M0 9 l22 31 h44 z"/></g>
+    <g fill="#D96F80" transform="translate(792)"><path d="M0 10 l22 30 h44 z"/></g>
+    <g fill="#C08A4B" transform="translate(858)"><path d="M0 8 l22 32 h44 z"/></g>
+    <g fill="#F9E4E4" transform="translate(924)"><path d="M0 10 l22 30 h44 z"/></g>
+    <g fill="#2B1D18" transform="translate(990)"><path d="M0 9 l22 31 h44 z"/></g>
+    <g fill="#D96F80" transform="translate(1056)"><path d="M0 10 l22 30 h44 z"/></g>
+    <g fill="#C08A4B" transform="translate(1122)"><path d="M0 8 l22 32 h44 z"/></g>
+  </svg>
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal in">
+      <p class="eyebrow">法式甜品工坊 · EST. 2016</p>
+      <h1>把甜，做成一件<em>值得记住</em>的小事</h1>
+      <p class="lead">甜屿只做当季食材的法式甜品。每天清晨现烤，从挑选水果到裱上最后一朵奶油花，每一份甜点都认真经过你的味蕾。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#works">看看招牌甜点</a>
+        <a class="btn btn-ghost" href="#contact">预约到店</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="num">120<i>+</i></div><div class="lab">季节甜品</div></div>
+        <div class="stat"><div class="num">12</div><div class="lab">专业甜品师</div></div>
+        <div class="stat"><div class="num">4.9</div><div class="lab">平均口碑</div></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal in">
+      <div class="arch"><img src="img/hero.jpg" alt="甜屿法式甜点工作台，草莓奶油蛋糕与马卡龙等当季甜点" width="1920" height="1080"></div>
+      <div class="float-badge">
+        <span class="dot">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#B95467" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3c1.5 3 6 4.5 6 9.5a6 6 0 1 1-12 0C6 7.5 10.5 6 12 3z"/>
+          </svg>
+        </span>
+        <div><b>当日现烤</b><span>每日 10:00 出炉</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section class="sec about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-pic reveal">
+      <img src="img/about.jpg" alt="甜品师在甜屿厨房为蛋糕裱花" width="1536" height="1024" loading="lazy">
+    </div>
+    <div class="about-copy reveal">
+      <p class="eyebrow">关于甜屿</p>
+      <h2 class="sec-title">一间只做「值得」的甜品工坊</h2>
+      <p style="margin-top:26px">甜屿创立于 2016 年，从一家只有四张桌子的小店开始。我们不追流行口味，只坚持一件事：<strong>当季、当天、当炉</strong>——水果只用当季的，奶油只用当天打的，面包只在开门前出炉。</p>
+      <p>主厨林小满在巴黎蓝带学成归来后，把法式甜点的克制与本地食材的鲜活放在一起。店里最受欢迎的草莓奶油蛋糕，就是这一想法的答案：三层戚风、两层鲜奶油，以及一大把清晨到货的草莓。</p>
+      <p>十年过去，甜屿依然每天只做固定数量，卖完即止。我们相信，甜点最好的样子，是新鲜。</p>
+      <div class="about-meta">
+        <div><div class="num">2016</div><div class="lab">创立年份</div></div>
+        <div><div class="num">120+</div><div class="lab">季节甜品</div></div>
+        <div><div class="num">4.9</div><div class="lab">顾客口碑</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Works ===== -->
+<section class="sec works" id="works">
+  <div class="wrap">
+    <div class="works-head">
+      <div class="reveal">
+        <p class="eyebrow">招牌甜点</p>
+        <h2 class="sec-title">这一季，我们推荐这四款</h2>
+        <p class="sec-sub">全部当日现做，数量有限。若想确保尝到，建议提前一天预约。</p>
+      </div>
+    </div>
+    <div class="works-grid">
+      <article class="work-card reveal">
+        <div class="work-pic"><img src="img/work-1.jpg" alt="草莓奶油蛋糕切块" width="1024" height="1024" loading="lazy"></div>
+        <div class="work-body">
+          <h3>草莓奶油蛋糕</h3>
+          <p>当季草莓 × 轻盈鲜奶油，甜屿十年招牌。</p>
+          <div class="work-foot">
+            <span class="work-price">¥38 / 块</span>
+            <button class="work-order" data-name="草莓奶油蛋糕">预订</button>
+          </div>
+        </div>
+      </article>
+      <article class="work-card reveal">
+        <div class="work-pic"><img src="img/work-2.jpg" alt="覆盆子马卡龙" width="1024" height="1024" loading="lazy"></div>
+        <div class="work-body">
+          <h3>覆盆子马卡龙</h3>
+          <p>树莓夹心微酸解腻，外壳酥脆，内里绵润。</p>
+          <div class="work-foot">
+            <span class="work-price">¥36 / 盒 3 枚</span>
+            <button class="work-order" data-name="覆盆子马卡龙">预订</button>
+          </div>
+        </div>
+      </article>
+      <article class="work-card reveal">
+        <div class="work-pic"><img src="img/work-3.jpg" alt="焦糖可颂" width="1024" height="1024" loading="lazy"></div>
+        <div class="work-body">
+          <h3>焦糖可颂</h3>
+          <p>72 小时低温发酵，出炉前刷一层薄焦糖。</p>
+          <div class="work-foot">
+            <span class="work-price">¥22 / 只</span>
+            <button class="work-order" data-name="焦糖可颂">预订</button>
+          </div>
+        </div>
+      </article>
+      <article class="work-card reveal">
+        <div class="work-pic"><img src="img/work-4.jpg" alt="柠檬千层蛋糕切面" width="1024" height="1024" loading="lazy"></div>
+        <div class="work-body">
+          <h3>柠檬千层</h3>
+          <p>手作酥皮 24 层，柠檬凝乳清亮不腻。</p>
+          <div class="work-foot">
+            <span class="work-price">¥42 / 块</span>
+            <button class="work-order" data-name="柠檬千层">预订</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Services ===== -->
+<section class="sec services" id="services">
+  <div class="wrap">
+    <div class="services-head reveal">
+      <p class="eyebrow">我们的服务</p>
+      <h2 class="sec-title">把甜，带到你的场合里</h2>
+      <p class="sec-sub">无论是重要日子的蛋糕，还是工作日午后的一口甜，甜屿都可以参与。</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc-card reveal">
+        <span class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a4 4 0 0 0-4 4c0 1.5 1 2 1 3.5S7.5 14 6 15a7 7 0 1 0 12 0c-1.5-1-3-1-3-4.5S16 8.5 16 7a4 4 0 0 0-4-4z"/>
+            <path d="M9 21h6"/>
+          </svg>
+        </span>
+        <h3>私人定制</h3>
+        <p>生日、婚宴、纪念日的主题蛋糕。从口味、造型到尺寸一对一沟通，提前 3 天预约，可到店自取或配送。</p>
+        <span class="tag">提前 3 天预约</span>
+      </article>
+      <article class="svc-card reveal">
+        <span class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 8h16l-1.5 13h-13L4 8z"/>
+            <path d="M8 8V6a4 4 0 0 1 8 0v2"/>
+            <path d="M4 13h16"/>
+          </svg>
+        </span>
+        <h3>企业茶歇</h3>
+        <p>会议、庆典的甜点台。按人数与预算定制搭配，含摆台与配送，郑州城区当日可达。</p>
+        <span class="tag">30 人起订</span>
+      </article>
+      <article class="svc-card reveal">
+        <span class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 4h12l1 5a6 6 0 0 1-6 5.5V18h3v3H8v-3h3v-3.5A6 6 0 0 1 5 9l1-5z"/>
+            <path d="M6.5 9h11"/>
+          </svg>
+        </span>
+        <h3>烘焙课堂</h3>
+        <p>周末小班，每期一款招牌甜点。从称料、打发到装饰全程上手，做完的作品自己带走。</p>
+        <span class="tag">每周六 14:00</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Team ===== -->
+<section class="sec team" id="team">
+  <div class="wrap">
+    <div class="team-head reveal">
+      <p class="eyebrow">我们的团队</p>
+      <h2 class="sec-title">做甜点的人，比甜点更有耐心</h2>
+      <p class="sec-sub">十二位伙伴，各自负责一款甜点到最好的状态。</p>
+    </div>
+    <div class="team-grid">
+      <article class="member reveal">
+        <div class="member-pic"><img src="img/team-1.jpg" alt="主厨林小满" width="900" height="1200" loading="lazy"></div>
+        <div class="member-body">
+          <h3>林小满</h3>
+          <div class="role">主厨 · 甜品研发</div>
+          <p>巴黎蓝带学成归来，甜屿十年菜单的主理人。相信「甜点最好的样子，是新鲜」。</p>
+        </div>
+      </article>
+      <article class="member reveal">
+        <div class="member-pic"><img src="img/team-2.jpg" alt="甜品师周雨" width="900" height="1200" loading="lazy"></div>
+        <div class="member-body">
+          <h3>周雨</h3>
+          <div class="role">甜品师 · 裱花与慕斯</div>
+          <p>负责所有定制蛋糕的造型与裱花，入行七年，能把任何一张参考图变成可以吃的蛋糕。</p>
+        </div>
+      </article>
+      <article class="member reveal">
+        <div class="member-pic"><img src="img/team-3.jpg" alt="面包师陈墨" width="900" height="1200" loading="lazy"></div>
+        <div class="member-body">
+          <h3>陈墨</h3>
+          <div class="role">面包师 · 发酵与酥皮</div>
+          <p>凌晨三点到店，负责可颂与千层酥皮。他说面团会说话，只要你肯早起听。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="contact-head reveal" style="margin-bottom:56px">
+      <p class="eyebrow">联系与预约</p>
+      <h2 class="sec-title">来尝一口新鲜</h2>
+      <p class="sec-sub">想预约、定制或问烘焙课，留下信息，我们会在 1 小时内联系你。</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="row">
+          <span class="ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/>
+              <circle cx="12" cy="10" r="2.6"/>
+            </svg>
+          </span>
+          <div><b>店铺地址</b><span>郑州市金水区花园路 68 号 · 甜屿甜品工坊</span></div>
+        </div>
+        <div class="row">
+          <span class="ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>
+            </svg>
+          </span>
+          <div><b>电话</b><span>0371-6666-8888（10:00–21:00）</span></div>
+        </div>
+        <div class="row">
+          <span class="ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-2.9-.4-4.1-1L3 20l1-5.4A8.5 8.5 0 1 1 21 11.5z"/>
+              <path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/>
+            </svg>
+          </span>
+          <div><b>微信</b><span>tianyupatisserie（备注「预约」更快通过）</span></div>
+        </div>
+        <div class="row">
+          <span class="ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 7v5l3.5 2"/>
+            </svg>
+          </span>
+          <div><b>营业时间</b><span>每日 10:00 – 21:00 · 招牌甜点售完即止</span></div>
+        </div>
+      </div>
+      <form class="form reveal" id="bookForm" novalidate>
+        <h3>预约或咨询</h3>
+        <p class="form-sub">留下联系方式，我们会在 1 小时内回复。</p>
+        <div class="field">
+          <label for="name">怎么称呼你</label>
+          <input id="name" name="name" type="text" placeholder="你的称呼" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="phone">手机号</label>
+          <input id="phone" name="phone" type="tel" placeholder="用于回复预约" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="msg">想预订什么</label>
+          <textarea id="msg" name="msg" placeholder="例如：周六下午 3 人，想预订草莓奶油蛋糕"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">提交预约</button>
+        <p class="form-note">演示站点：表单不会真实发送，仅作界面展示</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="cn">甜屿</div>
+        <div class="en">PÂTISSERIE</div>
+        <p>用当季的甜，认真生活。每天清晨现烤，售完即止。</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <b>逛逛</b>
+          <a href="#about">关于甜屿</a>
+          <a href="#works">招牌甜点</a>
+          <a href="#services">我们的服务</a>
+          <a href="#team">团队</a>
+        </div>
+        <div class="foot-col">
+          <b>联系</b>
+          <span>0371-6666-8888</span>
+          <span>tianyupatisserie</span>
+          <span>郑州市金水区花园路 68 号</span>
+        </div>
+        <div class="foot-col">
+          <b>营业</b>
+          <span>每日 10:00 – 21:00</span>
+          <span>周六烘焙课 14:00</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 甜屿 Pâtisserie · 郑州</span>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
